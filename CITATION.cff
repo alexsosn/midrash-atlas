@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using this metadata. Cite Sefaria separately."
+type: software
+title: "Link Exegesis: an offline-first Sefaria citation atlas"
+abstract: "A citation atlas and research instrument built from Sefaria's public Links API."
+authors:
+  - family-names: Sosnovshchenko
+    given-names: Oleksandr
+    orcid: "https://orcid.org/0009-0004-3846-8829"
+repository-code: "https://github.com/alexsosn/midrash-atlas"
+license: MIT
+keywords:
+  - "Sefaria"
+  - "midrash"
+  - "citation network"
+  - "digital humanities"
